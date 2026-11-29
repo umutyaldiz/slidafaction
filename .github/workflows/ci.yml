@@ -26,9 +26,14 @@ jobs:
       # so a plain install is the right call here.
       - run: npm install
 
+      # The bindings typecheck against the engine's published types, so the
+      # core has to be built first. `npm test` and `npm run typecheck` do that
+      # themselves, but building everything up front keeps the log readable
+      # and catches build errors before anything else.
+      - run: npm run build
+
       - run: npm run typecheck
       - run: npm test
-      - run: npm run build
 
       - name: Pack every package
         run: |

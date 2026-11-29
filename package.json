@@ -16,7 +16,9 @@
     "docs:dev": "npm run dev --workspace docs",
     "docs:build": "npm run build --workspace docs",
     "site": "npm run build && npm run docs:build",
+    "pretest": "npm run build:core",
     "test": "npm run test --workspaces --if-present",
+    "pretypecheck": "npm run build:core",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "clean": "node -e \"const{rmSync}=require('fs');for(const p of ['packages/core/dist','packages/react/dist','packages/vue/dist','apps/docs/out','apps/docs/.next'])rmSync(p,{recursive:true,force:true})\""
   },
