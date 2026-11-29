@@ -1,6 +1,6 @@
 {
   "name": "slidafaction",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Vertical, Instagram-style story flow engine: native scroll-snap, optional parallax, interstitial screens and typed callbacks.",
   "keywords": [
     "story",

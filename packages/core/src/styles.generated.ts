@@ -12,6 +12,20 @@ export const CORE_CSS = `/*!
  * .sf-shell, .sf-launcher or any ancestor.
  */
 
+/*
+ * The engine's own box model, so padded elements never outgrow their box on a
+ * page without a CSS reset — and inside a shadow root, where the page's reset
+ * cannot reach at all.
+ */
+.sf-shell,
+.sf-launcher,
+.sf-overlay,
+:where(.sf-shell, .sf-launcher, .sf-overlay) *,
+:where(.sf-shell, .sf-launcher, .sf-overlay) *::before,
+:where(.sf-shell, .sf-launcher, .sf-overlay) *::after {
+  box-sizing: border-box;
+}
+
 .sf-shell,
 .sf-launcher,
 .sf-overlay {
