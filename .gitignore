@@ -1,0 +1,20 @@
+node_modules/
+dist/
+out/
+.next/
+coverage/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.env
+.env.local
+npm-debug.log*
+.vitest/
+
+# Not part of the public repository
+apps/
+.local/
+
+# The docs workspace lives outside the repo, so a committed lockfile would not
+# match package.json; a fresh `npm install` resolves everything.
+package-lock.json

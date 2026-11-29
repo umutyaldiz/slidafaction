@@ -1,0 +1,73 @@
+{
+  "name": "slidafaction",
+  "version": "1.0.0",
+  "description": "Vertical, Instagram-style story flow engine: native scroll-snap, optional parallax, interstitial screens and typed callbacks.",
+  "keywords": [
+    "story",
+    "stories",
+    "vertical",
+    "scroll",
+    "scroll-snap",
+    "parallax",
+    "news",
+    "digest",
+    "carousel",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "Umut Yaldız",
+  "homepage": "https://www.umutyaldiz.com/slidafaction",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/umutyaldiz/slidafaction.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/umutyaldiz/slidafaction/issues"
+  },
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "unpkg": "./dist/index.global.js",
+  "jsdelivr": "./dist/index.global.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "gen:css": "node scripts/gen-css.mjs",
+    "prebuild": "npm run gen:css",
+    "build": "tsup",
+    "predev": "npm run gen:css",
+    "dev": "tsup --watch",
+    "pretest": "npm run gen:css",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "pretypecheck": "npm run gen:css",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "happy-dom": "^21.0.4",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

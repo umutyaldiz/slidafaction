@@ -1,0 +1,69 @@
+{
+  "name": "@slidafaction/vue",
+  "version": "1.0.0",
+  "description": "Vue 3 bindings for slidafaction: the <SlidaFaction> component and the useSlidaFaction composable. Nuxt ready.",
+  "keywords": [
+    "slidafaction",
+    "vue",
+    "vue3",
+    "nuxt",
+    "story",
+    "stories",
+    "vertical",
+    "scroll-snap",
+    "parallax",
+    "composable"
+  ],
+  "license": "MIT",
+  "author": "Umut Yaldız",
+  "homepage": "https://www.umutyaldiz.com/slidafaction",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/umutyaldiz/slidafaction.git",
+    "directory": "packages/vue"
+  },
+  "bugs": {
+    "url": "https://github.com/umutyaldiz/slidafaction/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "slidafaction": "^1.0.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "happy-dom": "^21.0.4",
+    "slidafaction": "^1.0.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8",
+    "vue": "^3.5.13"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

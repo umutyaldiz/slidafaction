@@ -1,0 +1,72 @@
+{
+  "name": "@slidafaction/react",
+  "version": "1.0.0",
+  "description": "React bindings for slidafaction: the <SlidaFaction> component and the useSlidaFaction headless hook. React 18/19, Next.js 15/16.",
+  "keywords": [
+    "slidafaction",
+    "react",
+    "nextjs",
+    "story",
+    "stories",
+    "vertical",
+    "scroll-snap",
+    "parallax",
+    "hook"
+  ],
+  "license": "MIT",
+  "author": "Umut Yaldız",
+  "homepage": "https://www.umutyaldiz.com/slidafaction",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/umutyaldiz/slidafaction.git",
+    "directory": "packages/react"
+  },
+  "bugs": {
+    "url": "https://github.com/umutyaldiz/slidafaction/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0",
+    "react-dom": "^18.2.0 || ^19.0.0",
+    "slidafaction": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "happy-dom": "^21.0.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "slidafaction": "^1.0.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

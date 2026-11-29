@@ -1,0 +1,42 @@
+{
+  "name": "slidafaction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vertical story flow engine — core, React/Vue bindings and the documentation site",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace slidafaction && npm run build --workspace @slidafaction/react && npm run build --workspace @slidafaction/vue",
+    "build:core": "npm run build --workspace slidafaction",
+    "build:react": "npm run build --workspace @slidafaction/react",
+    "build:vue": "npm run build --workspace @slidafaction/vue",
+    "dev": "npm run dev --workspace slidafaction",
+    "docs:dev": "npm run dev --workspace docs",
+    "docs:build": "npm run build --workspace docs",
+    "site": "npm run build && npm run docs:build",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "clean": "node -e \"const{rmSync}=require('fs');for(const p of ['packages/core/dist','packages/react/dist','packages/vue/dist','apps/docs/out','apps/docs/.next'])rmSync(p,{recursive:true,force:true})\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/umutyaldiz/slidafaction.git"
+  },
+  "bugs": {
+    "url": "https://github.com/umutyaldiz/slidafaction/issues"
+  },
+  "homepage": "https://www.umutyaldiz.com/slidafaction",
+  "license": "MIT",
+  "author": "Umut Yaldız"
+}
