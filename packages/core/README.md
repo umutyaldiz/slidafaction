@@ -1,5 +1,11 @@
 # slidafaction
 
+[![npm](https://img.shields.io/npm/v/slidafaction.svg)](https://www.npmjs.com/package/slidafaction)
+[![npm downloads](https://img.shields.io/npm/dm/slidafaction.svg)](https://www.npmjs.com/package/slidafaction)
+[![TypeScript types](https://img.shields.io/npm/types/slidafaction.svg)](https://github.com/umutyaldiz/slidafaction/blob/main/packages/core/src/types.ts)
+[![runtime dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen.svg)](https://github.com/umutyaldiz/slidafaction)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/umutyaldiz/slidafaction/blob/main/LICENSE)
+
 A vertical, Instagram-style story flow engine: **native scroll-snap**, optional parallax, interstitial screens, a time/category picker and typed events. Framework-agnostic — the React and Vue bindings drive this same engine.
 
 - No runtime dependencies. Ships ESM, CJS and an IIFE build for a plain `<script>`.

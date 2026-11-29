@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['20', '22']
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      # No lockfile is committed (the docs workspace lives outside this repo),
+      # so a plain install is the right call here.
+      - run: npm install
+
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+      - name: Pack every package
+        run: |
+          npm pack --dry-run --workspace slidafaction
+          npm pack --dry-run --workspace @slidafaction/react
+          npm pack --dry-run --workspace @slidafaction/vue

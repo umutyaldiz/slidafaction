@@ -1,5 +1,11 @@
 # @slidafaction/vue
 
+[![npm](https://img.shields.io/npm/v/%40slidafaction%2Fvue.svg)](https://www.npmjs.com/package/@slidafaction/vue)
+[![npm downloads](https://img.shields.io/npm/dm/%40slidafaction%2Fvue.svg)](https://www.npmjs.com/package/@slidafaction/vue)
+[![Vue](https://img.shields.io/npm/dependency-version/%40slidafaction%2Fvue/peer/vue.svg?label=Vue)](https://vuejs.org)
+[![TypeScript types](https://img.shields.io/npm/types/%40slidafaction%2Fvue.svg)](https://github.com/umutyaldiz/slidafaction/tree/main/packages/vue)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/umutyaldiz/slidafaction/blob/main/LICENSE)
+
 Vue 3 bindings for the [slidafaction](https://www.npmjs.com/package/slidafaction) story engine: the `<SlidaFaction>` component and the `useSlidaFaction` composable.
 
 - Vue 3.4+, Vite and Nuxt 3/4

@@ -1,5 +1,11 @@
 # @slidafaction/react
 
+[![npm](https://img.shields.io/npm/v/%40slidafaction%2Freact.svg)](https://www.npmjs.com/package/@slidafaction/react)
+[![npm downloads](https://img.shields.io/npm/dm/%40slidafaction%2Freact.svg)](https://www.npmjs.com/package/@slidafaction/react)
+[![React](https://img.shields.io/npm/dependency-version/%40slidafaction%2Freact/peer/react.svg?label=React)](https://react.dev)
+[![TypeScript types](https://img.shields.io/npm/types/%40slidafaction%2Freact.svg)](https://github.com/umutyaldiz/slidafaction/tree/main/packages/react)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/umutyaldiz/slidafaction/blob/main/LICENSE)
+
 React bindings for the [slidafaction](https://www.npmjs.com/package/slidafaction) story engine: the `<SlidaFaction>` component and the `useSlidaFaction` headless hook.
 
 - React 18.2+ and 19, Next.js 15–16 (App Router and Pages Router)
