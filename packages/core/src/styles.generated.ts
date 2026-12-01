@@ -1098,6 +1098,18 @@ export const CORE_CSS = `/*!
   filter: blur(var(--sf-lp-blur)) saturate(118%);
   transform: scale(1.06);
 }
+/*
+ * \`crossfade\` and \`stack\` take their tiles out of flow, which leaves the
+ * max-content track with nothing to measure — it collapses to zero width and
+ * the tiles, sized against it, disappear. Those two modes get a track that
+ * simply fills the preview box.
+ */
+:where(.sf-lp[data-sf-mode="crossfade"]) :where(.sf-lp-track),
+:where(.sf-lp[data-sf-mode="stack"]) :where(.sf-lp-track) {
+  display: block;
+  inset: 0;
+  width: 100%;
+}
 :where(.sf-lp[data-sf-mode="marquee"]) :where(.sf-lp-track) {
   animation: sf-marquee var(--sf-lp-speed) linear infinite;
 }

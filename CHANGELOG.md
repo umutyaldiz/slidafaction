@@ -2,11 +2,12 @@
 
 All notable changes to the published packages. The versions follow [semver](https://semver.org); the three packages are released together only when they actually change.
 
-## slidafaction 1.0.1 — 2026-11-30
+## slidafaction 1.0.1 — 2026-12-01
 
 ### Fixed
 
 - **The engine now sets its own box model.** Every element under `.sf-shell`, `.sf-launcher` and `.sf-overlay` is `box-sizing: border-box`. Padded elements could outgrow their box on a page without a CSS reset — and inside a shadow root, where the page's reset never reaches, this was always the case.
+- **The `crossfade` and `stack` launcher previews render again.** Both modes take their tiles out of flow, which left the `max-content` preview track with nothing to measure: it collapsed to zero width and the tiles, sized against it, were invisible. Those two modes now get a track that fills the preview box.
 
 No API or behaviour changes; `@slidafaction/react` and `@slidafaction/vue` 1.0.0 work with it unchanged.
 
